@@ -22,7 +22,12 @@ let renderer, raf, ro, controls
 
 onMounted(() => {
   const w = el.value.clientWidth, h = el.value.clientHeight
-  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+  try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+  } catch (e) {
+    status.value = 'nogl'
+    return
+  }
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2))
   renderer.setSize(w, h)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -103,7 +108,8 @@ onBeforeUnmount(() => {
 <template>
   <div class="scene" :style="{ height }">
     <div ref="el" class="canvas"></div>
-    <div v-if="status === 'loading'" class="loading"><span class="spin"></span> Loading 3D model…</div>
+    <div v-if="status === 'nogl'" class="loading">3D is not available on this device, but everything else works.</div>
+    <div v-else-if="status === 'loading'" class="loading"><span class="spin"></span> Loading 3D model…</div>
     <div class="hint">🖐️ Drag to turn · scroll to zoom</div>
   </div>
 </template>

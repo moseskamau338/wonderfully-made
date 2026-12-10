@@ -1,10 +1,10 @@
-import dust from './modules/dust'
-import cell from './modules/cell'
-import dna from './modules/dna'
-import energy from './modules/energy'
-import heart from './modules/heart'
-import lungs from './modules/lungs'
-import nerves from './modules/nerves'
+import dust from './modules/dust.js'
+import cell from './modules/cell.js'
+import dna from './modules/dna.js'
+import energy from './modules/energy.js'
+import heart from './modules/heart.js'
+import lungs from './modules/lungs.js'
+import nerves from './modules/nerves.js'
 
 // The journey order. To add a body system: create a module file and add it here.
 export const modules = [dust, cell, dna, energy, heart, lungs, nerves]
