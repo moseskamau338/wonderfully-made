@@ -1,6 +1,7 @@
 <script setup>
 import { computed } from 'vue'
 import { modules, stages } from '../data/curriculum'
+import IntroVideo from '../components/IntroVideo.vue'
 import { me, levelOf, xpForLevel, levelName, dueCards, todayIsSabbath } from '../store/progress'
 
 const p = me
@@ -46,6 +47,7 @@ const nextModule = computed(() => modules.find((m, i) => unlocked(i) && progress
       <div class="actions">
         <router-link v-if="due" to="/review" class="btn primary">🧠 Review {{ due }} card{{ due > 1 ? 's' : '' }}</router-link>
         <router-link :to="'/m/' + nextModule.id" class="btn" :class="{ primary: !due }">▶ Continue: {{ nextModule.title }}</router-link>
+        <IntroVideo label="🎬 Intro" :auto-open="!me.seenIntro" @opened="me.seenIntro = true" />
       </div>
     </section>
 

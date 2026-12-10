@@ -2,6 +2,7 @@
 import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { state, createProfile, selectProfile, levelOf } from '../store/progress'
+import IntroVideo from '../components/IntroVideo.vue'
 
 const router = useRouter()
 const name = ref('')
@@ -26,6 +27,7 @@ function pick(id) { selectProfile(id); router.push('/journey') }
         <h1>Fearfully &amp;<br /><span class="gold">Wonderfully Made</span></h1>
         <p class="verse">"I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works."<cite>Psalm 139:14</cite></p>
         <p class="lead">Explore the human body in 3D, from the atoms you are made of to the heart, lungs and brain. Play, recall, and master it step by step. No background needed.</p>
+        <IntroVideo />
       </div>
 
       <div class="card panel">

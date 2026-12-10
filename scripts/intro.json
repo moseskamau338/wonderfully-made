@@ -1,0 +1,16 @@
+{
+  "_note": "Sources for the intro film. scripts/build-intro.mjs downloads these from fal.ai and mixes public/video/intro.mp4 with ffmpeg (run in CI only when the file is missing).",
+  "music": "https://v3b.fal.media/files/b/0ab5d363/EpG4CFfaO3CUQs2d_BitD_music_generated.mp3",
+  "scenes": [
+    { "caption": "", "video": "https://v3b.fal.media/files/b/0ab5d36b/H1RBe200eYte8sCjt5SWU_Ns7P0xzW.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/ygXkTkvsiWppQHWrH2N8M_output.mp3" },
+    { "caption": "Dust & Breath", "video": "https://v3b.fal.media/files/b/0ab5d362/3K2ECAn3SIEk3b8IhmDqA_euWdrOnV.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/P57iHblZ83Vnj-5xM3DcQ_output.mp3" },
+    { "caption": "The Living Cell", "video": "https://v3b.fal.media/files/b/0ab5d364/5Xux4qoN83C8Cm-xGN18m_f2DkbhwJ.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/T8hN_dJ47-hkshWdfajZp_output.mp3" },
+    { "caption": "The Book of Life", "video": "https://v3b.fal.media/files/b/0ab5d361/mLGEjGasoSJQRRRPAHY76_RNnqRtci.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d363/cxRDGVArAhz0mxa-8XO53_output.mp3" },
+    { "caption": "Energy for Life", "video": "https://v3b.fal.media/files/b/0ab5d363/npnRcCeat5-u08uZSAgcW_WXtzw6gi.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d363/fU5agKu30tBRRQH-Jjn6k_output.mp3" },
+    { "caption": "The Framework", "video": "https://v3b.fal.media/files/b/0ab5d363/r57VvaTmjvsRUanHFOBsS_64XgVW1z.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/DsZYCU9WDRP5xrBUH7WJ-_output.mp3" },
+    { "caption": "The Messenger Network", "video": "https://v3b.fal.media/files/b/0ab5d364/eMntPr2LT1RNom1yC-YEc_nRoy4aVr.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/LXUZhFNYcOFm058VqDI56_output.mp3" },
+    { "caption": "The River of Life", "video": "https://v3b.fal.media/files/b/0ab5d363/gOg1IE0dVyHnm3eD1qMtL_NSShIVUj.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d362/ly1RBr3lGt5gG4YhzYm0w_output.mp3" },
+    { "caption": "The Breath of Life", "video": "https://v3b.fal.media/files/b/0ab5d365/ZbUc3zFeSlnAFa6lIyz2L_pohz4BOQ.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d363/MHsKAIXCb8oLXPZC9GgUD_output.mp3" },
+    { "caption": "Wonderfully Made", "video": "https://v3b.fal.media/files/b/0ab5d363/hq9rxTPJX-EbpqYWHbJ-w_jRDPYOUs.mp4", "voice": "https://v3b.fal.media/files/b/0ab5d363/Nb2qtMfUQNRHS8VxdHnQT_output.mp3" }
+  ]
+}
