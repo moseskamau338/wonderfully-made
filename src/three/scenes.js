@@ -77,6 +77,7 @@ export function dnaScene() {
     }
   }
   g.rotation.z = 0.35
+  g.scale.setScalar(0.42)
   return { object: g, update(t) { g.rotation.y = t * 0.35 } }
 }
 

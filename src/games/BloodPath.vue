@@ -5,19 +5,19 @@ const emit = defineEmits(['end'])
 
 // Schematic, front view: the body's RIGHT side is on YOUR left, as on an anatomy chart.
 const NODES = [
-  { id: 'vc', label: 'Venae cavae', x: 40, y: 175, fact: 'Low-oxygen blood returns from the body through the superior and inferior venae cavae.' },
+  { id: 'vc', label: 'Venae cavae', x: 32, y: 95, fact: 'Low-oxygen blood returns from the body through the superior and inferior venae cavae.' },
   { id: 'ra', label: 'Right atrium', x: 95, y: 125, fact: 'The right atrium receives blood from the body.' },
   { id: 'tri', label: 'Tricuspid valve', x: 95, y: 185, fact: 'The tricuspid valve opens into the right ventricle and stops backflow.' },
   { id: 'rv', label: 'Right ventricle', x: 135, y: 245, fact: 'The right ventricle pumps blood toward the lungs.' },
   { id: 'pv', label: 'Pulmonary valve', x: 165, y: 165, fact: 'The pulmonary valve guards the exit to the lungs.' },
   { id: 'pa', label: 'Pulmonary artery', x: 150, y: 80, fact: 'The pulmonary artery: the one artery carrying low-oxygen blood.' },
   { id: 'lungs', label: 'Lungs', x: 200, y: 25, fact: 'In the alveoli, CO₂ leaves and oxygen loads onto hemoglobin. The cell turns bright red!' },
-  { id: 'pvn', label: 'Pulmonary veins', x: 290, y: 75, fact: 'Pulmonary veins bring oxygen-rich blood back to the heart.' },
+  { id: 'pvn', label: 'Pulmonary veins', x: 345, y: 70, fact: 'Pulmonary veins bring oxygen-rich blood back to the heart.' },
   { id: 'la', label: 'Left atrium', x: 305, y: 125, fact: 'The left atrium receives fresh blood from the lungs.' },
   { id: 'mit', label: 'Mitral valve', x: 300, y: 185, fact: 'The mitral valve opens into the strongest chamber.' },
   { id: 'lv', label: 'Left ventricle', x: 260, y: 250, fact: 'The thick-walled left ventricle pumps to the entire body.' },
   { id: 'av', label: 'Aortic valve', x: 235, y: 165, fact: 'The aortic valve opens as the left ventricle squeezes.' },
-  { id: 'ao', label: 'Aorta', x: 245, y: 95, fact: 'The aorta, the body\'s largest artery. Coronary arteries branch off first to feed the heart itself.' },
+  { id: 'ao', label: 'Aorta', x: 255, y: 105, fact: 'The aorta, the body\'s largest artery. Coronary arteries branch off first to feed the heart itself.' },
   { id: 'body', label: 'Body', x: 200, y: 330, fact: 'Capillaries deliver oxygen to cells. The cell turns dark red again and heads home. One lap takes about a minute.' },
 ]
 const ORDER = NODES.map((n) => n.id)

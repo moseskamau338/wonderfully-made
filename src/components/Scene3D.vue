@@ -31,6 +31,7 @@ onMounted(() => {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2))
   renderer.setSize(w, h)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
+  renderer.toneMappingExposure = 0.85
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.value.appendChild(renderer.domElement)
 
@@ -39,8 +40,8 @@ onMounted(() => {
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture
   const camera = new THREE.PerspectiveCamera(40, w / h, 0.01, 100)
   camera.position.set(0, 0.6, 7)
-  scene.add(new THREE.HemisphereLight('#c7d2ff', '#2a1a10', 1.1))
-  const key = new THREE.DirectionalLight('#fff1dc', 2.2); key.position.set(3, 4, 5); scene.add(key)
+  scene.add(new THREE.HemisphereLight('#c7d2ff', '#2a1a10', 0.7))
+  const key = new THREE.DirectionalLight('#fff1dc', 1.6); key.position.set(3, 4, 5); scene.add(key)
   const rim = new THREE.DirectionalLight(props.color, 2.5); rim.position.set(-4, 2, -4); scene.add(rim)
 
   controls = new OrbitControls(camera, renderer.domElement)
