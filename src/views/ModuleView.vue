@@ -36,6 +36,16 @@ function onGameEnd(score) {
   award(`game-${m.value.id}`, `Played ${m.value.gameTitle}`, '🎮')
   if (modules.every((x) => me.value.games[x.id])) award('all-games', 'Player of every game', '🕹️')
 }
+const revealed = ref(false)
+watch(() => props.id, () => (revealed.value = false))
+const idea = computed({
+  get: () => me.value.designs?.[m.value.id] || '',
+  set: (v) => ((me.value.designs ||= {})[m.value.id] = v),
+})
+function reveal() {
+  revealed.value = true
+  if (idea.value.trim().length > 10) { award('inventor', 'Think like the Inventor', '🛠️'); addXP(5, 'Design idea') }
+}
 const reflection = computed({
   get: () => me.value.reflections[m.value.id] || '',
   set: (v) => (me.value.reflections[m.value.id] = v),
@@ -80,6 +90,14 @@ function saveReflection() {
               <span class="chip">✦ Creation lens</span>
               <p class="verse">"{{ m.verse.text }}"<cite>{{ m.verse.ref }}</cite></p>
               <p v-html="m.wonder"></p>
+              <div v-if="m.design" class="design">
+                <span class="chip">🛠️ Design challenge: think like the Inventor</span>
+                <p><b>The need:</b> {{ m.design.need }}</p>
+                <p class="muted">{{ m.design.prompt }}</p>
+                <textarea v-if="!revealed" v-model="idea" placeholder="Sketch your idea in a sentence or two. A guess is fine: trying first makes the answer stick."></textarea>
+                <button v-if="!revealed" class="btn" @click="reveal">Reveal the Creator's design</button>
+                <transition name="fade"><p v-if="revealed" class="revealed" v-html="m.design.reveal"></p></transition>
+              </div>
               <button class="btn primary" @click="step = 0">Begin lesson 1 →</button>
             </article>
 
@@ -172,6 +190,10 @@ function saveReflection() {
 .layer { border-left: 3px solid var(--c); padding: 4px 0 4px 14px; margin: 14px 0; }
 .layer p { margin: .3em 0 0; }
 .layer.adv { border-left-style: dashed; }
+.design { margin: 16px 0; padding: 16px; border-radius: 14px; border: 1px dashed var(--c); background: rgba(255,255,255,.03); }
+.design p { margin: .6em 0; }
+.design textarea { min-height: 70px; margin-bottom: 10px; }
+.revealed { border-left: 3px solid var(--gold); padding-left: 12px; }
 .analogy { background: rgba(255,210,122,.08); border: 1px solid rgba(255,210,122,.2); border-radius: 12px; padding: 12px 14px; margin: 16px 0; color: #f6e3b8; }
 .row { display: flex; gap: 10px; }
 .tiny { font-size: .8rem; }

@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { modules, comingSoon } from '../data/curriculum'
+import { modules, stages } from '../data/curriculum'
 import { me, levelOf, xpForLevel, levelName, dueCards, todayIsSabbath } from '../store/progress'
 
 const p = me
@@ -22,6 +22,7 @@ function progress(m) {
 }
 // Mastery-based unlocking: the next module opens once the previous one is read through or its quiz is mastered.
 function unlocked(idx) {
+  if (typeof idx !== 'number') idx = modules.indexOf(idx)
   if (idx === 0) return true
   const s = stats(modules[idx - 1])
   return s.mastered || s.read === s.total
@@ -49,33 +50,38 @@ const nextModule = computed(() => modules.find((m, i) => unlocked(i) && progress
     </section>
 
     <h2 class="serif">Your journey through the body</h2>
-    <p class="muted intro">From the dust you are made of, to the cell, the code, the energy, and the great organs. Each step builds on the last.</p>
+    <p class="muted intro">The path follows Dr. Stephen Smith's "Terms of Creation": first the materials, then the body built the way an inventor would build it, from framework to motor power to the systems that keep it alive. <router-link to="/about">Why?</router-link></p>
 
     <div class="path">
-      <div v-for="(m, i) in modules" :key="m.id" class="stop" :class="{ locked: !unlocked(i), right: i % 2 }">
-        <div class="node" :style="{ '--c': m.color }">
-          <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="track" /><circle cx="22" cy="22" r="19" class="fill" :style="{ strokeDasharray: (progress(m) / 100) * 119.4 + ' 200' }" /></svg>
-          <span>{{ m.icon }}</span>
-        </div>
-        <router-link :to="'/m/' + m.id" class="mcard panel" :style="{ '--c': m.color }">
-          <div class="cover" :style="{ backgroundImage: `url(./${m.cover})` }"></div>
-          <div class="body">
-            <small class="step">Step {{ i + 1 }}</small>
-            <h3>{{ m.title }}</h3>
-            <p class="muted sub">{{ m.subtitle }}</p>
-            <div class="chips">
-              <span class="chip">📖 {{ stats(m).read }}/{{ stats(m).total }}</span>
-              <span class="chip" :class="{ ok: stats(m).mastered }">{{ stats(m).mastered ? '⭐ Mastered' : `📝 ${stats(m).best}%` }}</span>
-              <span class="chip" :class="{ ok: stats(m).played }">🎮 {{ stats(m).played ? 'Played' : m.gameTitle }}</span>
+      <template v-for="st in stages" :key="st.title">
+        <div class="stage-h"><h3 class="serif">{{ st.title }}</h3><small class="muted">{{ st.note }}</small></div>
+        <template v-for="(m, j) in st.items" :key="m.id || m.title">
+          <div v-if="!m.soon" class="stop" :class="{ locked: !unlocked(m), right: modules.indexOf(m) % 2 }">
+            <div class="node" :style="{ '--c': m.color }">
+              <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="track" /><circle cx="22" cy="22" r="19" class="fill" :style="{ strokeDasharray: (progress(m) / 100) * 119.4 + ' 200' }" /></svg>
+              <span>{{ m.icon }}</span>
             </div>
-            <p v-if="!unlocked(i)" class="lockmsg">🔒 Finish "{{ modules[i - 1].title }}" to unlock (you can still peek)</p>
+            <router-link :to="'/m/' + m.id" class="mcard panel" :style="{ '--c': m.color }">
+              <div class="cover" :style="{ backgroundImage: `url(./${m.cover})` }"></div>
+              <div class="body">
+                <small class="step">Step {{ modules.indexOf(m) + 1 }}</small>
+                <h3>{{ m.title }}</h3>
+                <p class="muted sub">{{ m.subtitle }}</p>
+                <div class="chips">
+                  <span class="chip">📖 {{ stats(m).read }}/{{ stats(m).total }}</span>
+                  <span class="chip" :class="{ ok: stats(m).mastered }">{{ stats(m).mastered ? '⭐ Mastered' : `📝 ${stats(m).best}%` }}</span>
+                  <span class="chip" :class="{ ok: stats(m).played }">🎮 {{ stats(m).played ? 'Played' : m.gameTitle }}</span>
+                </div>
+                <p v-if="!unlocked(m)" class="lockmsg">🔒 Finish "{{ modules[modules.indexOf(m) - 1].title }}" to unlock (you can still peek)</p>
+              </div>
+            </router-link>
           </div>
-        </router-link>
-      </div>
-      <div class="stop soon" v-for="(c, j) in comingSoon" :key="c.title" :class="{ right: (modules.length + j) % 2 }">
-        <div class="node"><span>{{ c.icon }}</span></div>
-        <div class="mcard panel ghost"><div class="body"><small class="step">Coming soon</small><h3>{{ c.title }}</h3><p class="muted sub">{{ c.verse }}</p></div></div>
-      </div>
+          <div v-else class="stop soon" :class="{ right: j % 2 }">
+            <div class="node"><span>{{ m.icon }}</span></div>
+            <div class="mcard panel ghost"><div class="body"><small class="step">Coming soon</small><h3>{{ m.title }}</h3><p class="muted sub">{{ m.verse }}</p></div></div>
+          </div>
+        </template>
+      </template>
     </div>
   </div>
 </template>
@@ -108,6 +114,8 @@ const nextModule = computed(() => modules.find((m, i) => unlocked(i) && progress
 .locked .mcard { filter: grayscale(.7); opacity: .7; }
 .lockmsg { font-size: .8rem; color: var(--muted); margin: 8px 0 0; }
 .soon { opacity: .5; }
+.stage-h { position: relative; z-index: 1; text-align: center; background: var(--bg); padding: 10px 16px; margin: 14px auto 0; border-radius: 14px; border: 1px solid var(--line); max-width: 460px; }
+.stage-h h3 { margin: 0; color: var(--gold); }
 .ghost { border-style: dashed; }
 @media (max-width: 760px) {
   .path::before { left: 32px; }

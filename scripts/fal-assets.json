@@ -11,5 +11,7 @@
   "public/covers/energy.webp": "https://v3b.fal.media/files/b/0ab5d1fd/qzgf4_OPtJKvqBXYrFPMf_IMOHDYLD.webp",
   "public/covers/heart.webp": "https://v3b.fal.media/files/b/0ab5d1fc/NgzFe7aYtOH-GtzgkY3g1_Ql6V4udk.webp",
   "public/covers/lungs.webp": "https://v3b.fal.media/files/b/0ab5d1fc/c5TbF3Y4JVFvWtzZQtC6s_yhNVuxVq.webp",
-  "public/covers/nerve.webp": "https://v3b.fal.media/files/b/0ab5d1fc/H3gHhWf5gNsz2PTw6NIVG_5rlQX1bQ.webp"
+  "public/covers/nerve.webp": "https://v3b.fal.media/files/b/0ab5d1fc/H3gHhWf5gNsz2PTw6NIVG_5rlQX1bQ.webp",
+  "public/models/skeleton.glb": "https://v3b.fal.media/files/b/0ab5d2d0/MaitLrIuhGa9925SmylGt_model.glb",
+  "public/covers/bones.webp": "https://v3b.fal.media/files/b/0ab5d2c7/RtPiTmVK55r5_w2hXn-xJ_FNfdLX4h.webp"
 }

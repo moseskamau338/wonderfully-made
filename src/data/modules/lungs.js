@@ -9,6 +9,11 @@ export default {
   verse: { text: 'The Spirit of God hath made me, and the breath of the Almighty hath given me life.', ref: 'Job 33:4' },
   wonder:
     'The first thing Scripture says God gave Adam after forming him was <b>breath</b>. You take about 20,000 breaths a day, mostly without thinking. Each one brings oxygen to cells that, as you learned in <i>Energy for Life</i>, need it to catch electrons at the end of the energy chain. Every breath is a fresh gift.',
+  design: {
+    need: 'Blood must take in oxygen and dump carbon dioxide fast, through a surface thin enough for gases to cross, yet kept safe inside the body away from dust and germs.',
+    prompt: 'How would you fit a huge, delicate exchange surface into a chest?',
+    reveal: 'A branching tree of tubes ends in <b>hundreds of millions of tiny air sacs</b> with walls thinner than tissue paper, wrapped in capillaries. A dome-shaped muscle below pulls air in, and mucus and beating cilia keep the tubes clean.',
+  },
   lessons: [
     {
       id: 'airway',

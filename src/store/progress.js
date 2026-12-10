@@ -38,6 +38,7 @@ export function createProfile(name, avatar) {
     streak: { count: 0, last: null, best: 0 },
     depth: 'simple',  // simple | deeper | advanced
     reflections: {},  // module: text
+    designs: {},      // module: learner's own design idea
     log: [],          // recent activity
   }
   state.current = id

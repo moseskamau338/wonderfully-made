@@ -11,7 +11,7 @@ const file = ref(null)
 
 const BADGES = [
   ['first-lesson', '📖', 'First Lesson'], ['first-quiz', '📝', 'First Quiz'], ['recall-50', '🧠', '50 Recalls'],
-  ['long-memory', '🗝️', 'Long-term Memory'], ['all-games', '🕹️', 'Every Game'], ['streak-7', '🔥', '7-day Streak'],
+  ['long-memory', '🗝️', 'Long-term Memory'], ['inventor', '🛠️', 'Think like the Inventor'], ['all-games', '🕹️', 'Every Game'], ['streak-7', '🔥', '7-day Streak'],
   ...modules.map((m) => [`master-${m.id}`, m.icon, `Mastered ${m.title}`]),
 ]
 const earned = (id) => !!p.value.badges[id]

@@ -18,12 +18,29 @@
         <li><b>Learning is living.</b> "True education is life, and he who learns much must live much." Each module ends with a practical health law to try, in the spirit of the Adventist health message.</li>
         <li><b>No rivalry.</b> Sutherland criticised schools that drove students by making them try to outstrip one another. So there are no leaderboards: you are measured only against mastery and your own past self.</li>
       </ul>
-      <p class="muted small">
-        About the story you remembered, of a teacher who used the Bible to teach anatomy and physiology and whose students excelled: I searched the full text of
-        <i>Living Fountains</i> and could not find that anecdote there. I could only check part of <i>Studies in Christian Education</i>, so it may be in the
-        rest of that book or in another writer. If you find the page, it can be added here.
+    </section>
+
+    <section class="panel pad">
+      <span class="chip">🛠️ The teacher who taught anatomy "in terms of creation"</span>
+      <h2>Dr. Stephen Smith: think the thought of the Creator</h2>
+      <p>
+        On 13 October 1902, the veteran New York surgeon Dr. Stephen Smith addressed medical students at Syracuse University on "How to Study Anatomy".
+        He complained that students memorised the clavicle, then the scapula, then the femur, "abstract facts having no necessary connection with each other",
+        like learning a language by memorising its dictionary. After "many years in teaching anatomy" he proposed a different course, one that would
+        "thoroughly interest the average student from the first" and help him "firmly to retain in his memory" the details.
       </p>
-      <p class="muted small">Source: E. A. Sutherland, <i>Living Fountains or Broken Cisterns: An Educational Problem for Protestants</i> (1900), chapter on the sciences in the Christian school, sidenotes "Physiology the central science" and "The basis of every educational effort". Public domain, Project Gutenberg #61640.</p>
+      <p>His method: study the body as its inventor would build it.</p>
+      <ul>
+        <li><b>Function first, then structure.</b> "The function to be performed must first be recognized before the structure is devised." Every module here opens with a <b>Design challenge</b>: you meet the need and try to solve it before the body's design is revealed.</li>
+        <li><b>Begin with Creation.</b> He started from Genesis: there "was not a man to till the ground", so man was made, "formed of the dust of the ground". Our journey also begins with <i>Dust &amp; Breath</i>.</li>
+        <li><b>Build in the inventor's order.</b> "Every inventor creates, first, the frame-work; second, the apparatus which operates it; third, the motor power…; fourth, the mechanism by which the life and the integrity of the organism is to be maintained; fifth, the organs by which the machine, as a whole, is to be reproduced." The journey is arranged in exactly these stages.</li>
+        <li><b>Become the inventor.</b> The student "becomes himself a creator" and is "led to think the thought of the Creator". The <i>Inventor's Workshop</i> game puts you in that seat.</li>
+      </ul>
+      <p class="muted small">
+        Source: Alonzo T. Jones, <i>The Place of the Bible in Education</i> (1903), chapter XVI, "The Study of Physical Science: Anatomy", pp. 152 ff., which reprints Smith's address
+        (first published in the <i>Medical Record</i>, 3 January 1903). Jones presents it as "a perfect illustration of the principle of the Bible as the text-book in science".
+        Thanks to Moses for tracking it down.
+      </p>
     </section>
 
     <section class="panel pad">

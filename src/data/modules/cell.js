@@ -12,6 +12,11 @@ export default {
   },
   wonder:
     'A single cell is too small to see, yet it holds a library, factories, a postal service, power stations and recycling plants, all working together without a supervisor shouting orders. The more closely scientists look, the more ordered it appears. For the believer, each cell is a small sermon on <b>design</b>: many parts, one purpose.',
+  design: {
+    need: 'Trillions of tiny living units must each make their own parts, get their own energy, dispose of their own waste and keep the outside out.',
+    prompt: 'If each unit were a small city, what departments would it need?',
+    reveal: 'Each cell has a <b>wall with gates</b> (membrane), a <b>library of plans</b> (nucleus), <b>workbenches and assembly lines</b> (ribosomes, ER), a <b>post office</b> (Golgi), <b>power stations</b> (mitochondria) and <b>recycling</b> (lysosomes), all connected by roads (cytoskeleton).',
+  },
   lessons: [
     {
       id: 'count',

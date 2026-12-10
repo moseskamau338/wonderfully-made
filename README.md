@@ -12,9 +12,12 @@ A gamified, 3D way to learn **anatomy, physiology and biochemistry**, from the a
 | 2 | 🦠 The Living Cell | Cell City |
 | 3 | 🧬 The Book of Life: DNA and proteins | Code Breaker |
 | 4 | ⚡ Energy for Life: from sunlight to ATP | ATP Factory |
-| 5 | ❤️ The River of Life: heart and blood | Blood Path |
-| 6 | 🫁 The Breath of Life: lungs | Breath Keeper |
-| 7 | 🧠 The Messenger Network: brain and nerves | Reflex Lab |
+| 5 | 🦴 The Framework: bones, joints and levers | Inventor's Workshop |
+| 6 | 🧠 The Messenger Network: brain and nerves | Reflex Lab |
+| 7 | ❤️ The River of Life: heart and blood | Blood Path |
+| 8 | 🫁 The Breath of Life: lungs | Breath Keeper |
+
+The journey follows Dr. Stephen Smith's "Terms of Creation" order for studying anatomy (1902, reprinted in A. T. Jones, *The Place of the Bible in Education*, 1903, ch. XVI): materials, then framework, the apparatus that moves it, motor power, the systems that maintain life, and reproduction. Every module opens with a **Design challenge** (function first, structure second).
 
 Each module has: a Creation lens and verse, 6 lessons with **Simple / Deeper / Advanced** layers and an analogy, a recall question after each lesson, a mastery quiz (80% to master), a hands-on game, a practical health law ("Live it") and a reflection prompt.
 
@@ -40,7 +43,7 @@ npm run dev
 
 1. Copy a file in `src/data/modules/` (for example `heart.js`) and write its lessons, quiz, health tips and reflection.
 2. Add a game component in `src/games/` and set `game: 'YourGame'` in the module.
-3. Register the module in `src/data/curriculum.js` (and remove it from `comingSoon`).
+3. Put the module in the right stage in `src/data/curriculum.js`, replacing its `soon(...)` placeholder.
 4. Optional: generate a GLB with fal.ai, add it to `scripts/fal-assets.json`, and set `model: 'name'`.
 
 ## Deploy

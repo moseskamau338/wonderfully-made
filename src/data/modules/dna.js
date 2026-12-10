@@ -12,6 +12,11 @@ export default {
   },
   wonder:
     'David wrote of a <b>book</b> in which all his members were written before they were formed. Three thousand years later, scientists found that every cell does carry a written text: a code of four letters, read in three-letter words, that directs how the body is built. Information always points the believer back to a Mind.',
+  design: {
+    need: 'The plans for an entire body must fit inside every cell, be copied billions of times with almost no errors, and be read in pieces as needed.',
+    prompt: 'How would you store and copy that much information in a space too small to see?',
+    reveal: 'A <b>four-letter code</b> on a long, twisted, two-stranded molecule. Each strand is a template for the other, so copying is built in. Working copies (mRNA) are read in three-letter words, and proofreading enzymes fix mistakes.',
+  },
   lessons: [
     {
       id: 'letters',

@@ -12,6 +12,11 @@ export default {
   },
   wonder:
     'On Day 3 God made plants; on Day 4 He set the sun to rule the day; on Day 6 He gave plants to people as food. Biochemistry shows how fitting that order is: plants capture sunlight and store it in sugar, and your cells release that stored sunlight to power every heartbeat and thought. The <b>Creation order is an energy chain</b>.',
+  design: {
+    need: 'Every cell needs a steady supply of usable energy, but food arrives only a few times a day, and burning it all at once would cook the cell.',
+    prompt: 'How would you release energy from food safely and store it in a form every part can use?',
+    reveal: 'Food energy, first captured from sunlight by plants, is released in <b>many small controlled steps</b> and saved as small <b>ATP coins</b>. The biggest payoff comes from a <b>turbine</b> (ATP synthase) driven by oxygen at the end of the line.',
+  },
   lessons: [
     {
       id: 'sun',

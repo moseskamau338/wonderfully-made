@@ -9,6 +9,11 @@ export default {
   verse: { text: 'For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.', ref: '2 Timothy 1:7' },
   wonder:
     'The brain is the organ through which you think, choose, remember and worship. Adventist writers long taught that the mind is the place where God speaks to us, and that whatever weakens the brain weakens our ability to choose the right. Modern neuroscience confirms how much the <b>frontal lobe</b>, the seat of judgment and self-control, is shaped by our habits.',
+  design: {
+    need: 'Every part of the body must report to a command centre and receive instant orders, and some dangers need a response faster than thinking.',
+    prompt: 'How would you build a communication network for the body? Would everything go through one centre?',
+    reveal: 'Long living wires (<b>neurons</b>), insulated with myelin for speed, carry electrical signals. They pass messages at chemical junctions (synapses), and a <b>spinal shortcut</b> handles reflexes before the brain even knows.',
+  },
   lessons: [
     {
       id: 'neurons',

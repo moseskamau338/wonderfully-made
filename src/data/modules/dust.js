@@ -12,6 +12,11 @@ export default {
   },
   wonder:
     'Genesis describes two steps: the body is <b>formed from the ground</b>, then <b>given breath</b>. Chemistry agrees on the first part in a striking way. The elements in your body are the same elements found in the earth. What makes you alive is not new material, but that ordinary material <b>arranged with purpose</b> and kept running by a constant flow of energy.',
+  design: {
+    need: 'You must build a living body out of nothing but ordinary earth. It has to hold water, carry electric signals and store energy, and it must never stop working.',
+    prompt: 'Which raw materials would you choose? Light ones or heavy ones? Few or many kinds?',
+    reveal: 'The Designer chose mostly <b>light, common elements</b> (O, C, H, N) that bond in endless ways, filled the body with <b>water</b> to carry and cool everything, and added a pinch of minerals (Ca, P, Na, K) for bones and signals. Simple materials, extraordinary arrangement.',
+  },
   lessons: [
     {
       id: 'elements',

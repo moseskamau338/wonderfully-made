@@ -9,6 +9,11 @@ export default {
   verse: { text: 'For the life of the flesh is in the blood.', ref: 'Leviticus 17:11' },
   wonder:
     'Moses wrote that "the life of the flesh is in the blood" thousands of years before anyone knew blood carried oxygen, food, heat, defence and messages to every cell. The heart that drives it begins beating weeks after conception and does not stop to rest for a lifetime.',
+  design: {
+    need: 'Thirty trillion cells, some over a metre from the centre, all need food and oxygen delivered and waste removed every minute, for a whole lifetime, without a break.',
+    prompt: 'What kind of delivery system would you design? What must the pump be like?',
+    reveal: 'A closed network of tubes (vessels) filled with a <b>carrier fluid</b> (blood), driven by a <b>self-starting, two-sided pump</b> with one-way valves: one side to the lungs, one side to the body.',
+  },
   lessons: [
     {
       id: 'pump',
