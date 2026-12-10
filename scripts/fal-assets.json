@@ -1,0 +1,15 @@
+{
+  "_note": "Assets generated with fal.ai (Tripo H3.5 for 3D models, Nano Banana 3 for cover art). CI downloads any that are missing and commits them so the repo keeps its own copy.",
+  "public/models/heart.glb": "https://v3b.fal.media/files/b/0ab5d205/ftCSeT028dF6pPOHzznt6_model.glb",
+  "public/models/lungs.glb": "https://v3b.fal.media/files/b/0ab5d205/coV5hJ8DvLifxY1k50q_D_model.glb",
+  "public/models/brain.glb": "https://v3b.fal.media/files/b/0ab5d205/aPqVro8J3UqVJ_Aaut8k2_model.glb",
+  "public/models/cell.glb": "https://v3b.fal.media/files/b/0ab5d205/KErqezZDlA1NgmDx4nopj_model.glb",
+  "public/covers/hero.webp": "https://v3b.fal.media/files/b/0ab5d1fc/ypQ92AtVA0GYz7NRDx54R_P2NVmzX4.webp",
+  "public/covers/dust.webp": "https://v3b.fal.media/files/b/0ab5d1fc/69AT-n4lscdBknJCYX2Jk_pmMNSnQi.webp",
+  "public/covers/cell.webp": "https://v3b.fal.media/files/b/0ab5d1fd/XNmaMKWRfhiHW-uRSo5EM_VgOgtEQw.webp",
+  "public/covers/dna.webp": "https://v3b.fal.media/files/b/0ab5d1fc/QGuLxTsOh2hP0NWSM-iQL_93NmlLZx.webp",
+  "public/covers/energy.webp": "https://v3b.fal.media/files/b/0ab5d1fd/qzgf4_OPtJKvqBXYrFPMf_IMOHDYLD.webp",
+  "public/covers/heart.webp": "https://v3b.fal.media/files/b/0ab5d1fc/NgzFe7aYtOH-GtzgkY3g1_Ql6V4udk.webp",
+  "public/covers/lungs.webp": "https://v3b.fal.media/files/b/0ab5d1fc/c5TbF3Y4JVFvWtzZQtC6s_yhNVuxVq.webp",
+  "public/covers/nerve.webp": "https://v3b.fal.media/files/b/0ab5d1fc/H3gHhWf5gNsz2PTw6NIVG_5rlQX1bQ.webp"
+}
